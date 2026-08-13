@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — SunTravel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+
+        <a href="index.html" class="logo">SunTravel</a>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="resorts.html">Курорты</a>
+            <a href="promotions.html">Акции</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="cart.html">
+                🛒 Корзина <span id="cart-count">0</span>
+            </a>
+        </nav>
+
+    </div>
+</header>
+
+
+<section class="page-header">
+    <div class="container">
+        <span>SunTravel</span>
+        <h1>Свяжитесь с нами</h1>
+        <p>
+            Поможем подобрать подходящий вариант отдыха.
+        </p>
+    </div>
+</section>
+
+
+<section class="section">
+
+    <div class="container contact-grid">
+
+        <div>
+            <h2>Наши контакты</h2>
+
+            <p>
+                📞 +7 (900) 123-45-67
+            </p>
+
+            <p>
+                ✉ hello@suntravel.ru
+            </p>
+
+            <p>
+                📍 Москва, ул. Примерная, 10
+            </p>
+
+            <p>
+                Пн–Пт: 09:00–20:00
+            </p>
+        </div>
+
+
+        <form class="contact-form" onsubmit="return false;">
+            <input
+                id="contact-name"
+                name="name"
+                type="text"
+                placeholder="Ваше имя"
+                required>
+
+            <input
+                id="contact-phone"
+                name="phone"
+                type="tel"
+                placeholder="Телефон"
+                required>
+
+            <textarea
+                id="contact-message"
+                name="message"
+                placeholder="Ваш вопрос"
+                rows="5"></textarea>
+
+            <button class="btn btn-primary" type="submit">
+                Отправить
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 SunTravel</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
